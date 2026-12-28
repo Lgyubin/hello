@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이번 주 점심 메뉴 후보</title>
+<style>
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    color: #1f2328;
+    background: #f7f8fa;
+  }
+  .wrap {
+    max-width: 560px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #e1e4e8;
+    border-radius: 12px;
+    padding: 28px 28px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+  h1 {
+    margin: 0 0 4px;
+    font-size: 20px;
+  }
+  p.sub {
+    margin: 0 0 20px;
+    font-size: 13px;
+    color: #59636e;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+  }
+  caption {
+    text-align: left;
+    font-size: 13px;
+    color: #59636e;
+    padding-bottom: 8px;
+  }
+  th, td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #e8eaed;
+    text-align: left;
+  }
+  thead th {
+    background: #eef1f5;
+    font-weight: 600;
+    font-size: 13px;
+    color: #3b4252;
+    border-bottom: 2px solid #c9d0d8;
+  }
+  tbody tr:last-child td {
+    border-bottom: none;
+  }
+  td.day {
+    width: 22%;
+    font-weight: 600;
+    color: #1f4e8c;
+    white-space: nowrap;
+  }
+  td.menu {
+    word-break: keep-all;
+  }
+  footer {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #6e7781;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>이번 주 점심 메뉴 후보</h1>
+    <p class="sub">요일별 점심 메뉴 후보 5개예요. 입맛에 맞게 골라 보세요.</p>
+    <table>
+      <caption>이번 주 점심 메뉴 후보 (5개)</caption>
+      <thead>
+        <tr>
+          <th scope="col">요일</th>
+          <th scope="col">메뉴</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="day">월요일</td>
+          <td class="menu">김치찌개 + 계란말이</td>
+        </tr>
+        <tr>
+          <td class="day">화요일</td>
+          <td class="menu">비빔밥</td>
+        </tr>
+        <tr>
+          <td class="day">수요일</td>
+          <td class="menu">돈가스</td>
+        </tr>
+        <tr>
+          <td class="day">목요일</td>
+          <td class="menu">카레라이스</td>
+        </tr>
+        <tr>
+          <td class="day">금요일</td>
+          <td class="menu">우동 + 초밥</td>
+        </tr>
+      </tbody>
+    </table>
+    <footer>원본: lunch.txt</footer>
+  </div>
+</body>
+</html>
